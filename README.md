@@ -4,7 +4,7 @@
 
 J'aime analyser des données brutes pour comprendre ce qu'elles disent, faire des prédictions et aider à la décision.
 
-Amiens-Paris · **Je cherche un stage en data de 3 à 4 mois, dès le 12 avril 2027, en Île-de-France/Amiens.**
+Amiens-Paris · **Je cherche un stage en data de 3 à 4 mois, dès le 12 avril 2027, en Île-de-France ou à Amiens**
 
 ## Projets
 
