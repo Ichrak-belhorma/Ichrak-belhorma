@@ -4,7 +4,9 @@
 
 J'aime analyser des données brutes pour comprendre ce qu'elles disent, faire des prédictions et aider à la décision.
 
-Amiens-Paris · **Je cherche un stage en data de 3 à 4 mois, dès le 12 avril 2027, en Île-de-France ou à Amiens**
+Amiens-Paris · **Je cherche un stage en data de 3 à 4 mois, dès le 12 avril 2027, en Île-de-France ou à Amiens.**
+
+Après ce stage, je suis ouverte à une alternance dès septembre 2027.
 
 [Portfolio](https://ichrak-belhorma.vercel.app) · [Email](mailto:belhorma.ichrak@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ichrak-belhorma)
 
